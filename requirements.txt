@@ -1,0 +1,8 @@
+# Dependencies
+schedule>=1.0.0
+watchdog>=2.0.0
+click>=8.0.0
+
+# Dev
+mypy>=1.0.0
+ruff>=0.1.0
